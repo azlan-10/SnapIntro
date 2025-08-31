@@ -1,0 +1,52 @@
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Build outputs
+dist/
+build/
+out/
+.vite/
+
+# TypeScript
+*.tsbuildinfo
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backend generated files
+Backend/Audiofiles/
+Backend/FinalVideo/
+Backend/Videofiles/
+Backend/storage/uploads/
+
+# Frontend generated files
+Frontend/node_modules/
+Frontend/dist/
+
+# Misc
+*.bak
+*.tmp
+*.swp
