@@ -34,8 +34,15 @@ UploadRouter.post("/", upload.single("Pdf-file"), async (req, res) => {
     `;
 
     
+    // const Airesponse = await getCvIntro(prompt);
+    // const audioBuffer = await generateMurfSpeech(Airesponse);
     const Airesponse = await getCvIntro(prompt);
-    const audioBuffer = await generateMurfSpeech(Airesponse);
+
+console.log("===== GEMINI RESPONSE =====");
+console.log(Airesponse);
+console.log("Type:", typeof Airesponse);
+
+const audioBuffer = await generateMurfSpeech(Airesponse);
 
     
     const audioPath = path.join(process.cwd(), "Audiofiles", "intro.mp3");
